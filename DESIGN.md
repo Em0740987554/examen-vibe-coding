@@ -4,7 +4,7 @@
 
 ## Pour Inès
 - Ce qu'elle doit trouver en premier : Inès trouve en moins de 10 secondes ce qui la concerne
-- Ce qu'elle doit pouvoir faire ensuite : sait quoi faire ensuite
+- Ce qu'elle doit pouvoir faire ensuite : appeler, reserver un creneau, voir les horaires
 
 ## Couleurs
 - Texte : #222222 
