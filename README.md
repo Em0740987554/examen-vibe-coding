@@ -4,7 +4,7 @@
 
 Emma GREGOIRE
 
-**Mon site en ligne** : (https://em0740987554.github.io/examen-vibe-coding/)
+**Mon site en ligne** : https://em0740987554.github.io/examen-vibe-coding/
 
 ---
 
