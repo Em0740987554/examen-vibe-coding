@@ -3,22 +3,23 @@
 > Remplacez chaque « À compléter » par vos choix. Copilot s'en sert : plus c'est précis, plus le résultat vous ressemblera.
 
 ## Pour Inès
-- Ce qu'elle doit trouver en premier : À compléter
-- Ce qu'elle doit pouvoir faire ensuite : À compléter
+- Ce qu'elle doit trouver en premier : Inès trouve en moins de 10 secondes ce qui la concerne
+- Ce qu'elle doit pouvoir faire ensuite : sait quoi faire ensuite
 
 ## Couleurs
-- Texte : À compléter (code hexadécimal, par exemple #1A1A1A)
-- Fond : À compléter
-- Accent (liens, boutons) : À compléter
+- Texte : #222222 
+- Fond : #F5F3EE
+- Accent (liens, boutons) : #082C0F
 
 ## Typographie
-- Police : À compléter
-- Taille minimale du texte : À compléter
+- Police des titres : Anton SC, pour des titres courts
+- Police du texte : Inter Medium
+- Taille minimale du texte : 16 px minimum
 
 ## Ton
-- Tutoiement ou vouvoiement, style des phrases : À compléter
+- Tutoiement ou vouvoiement, style des phrases : Tutoiement, on reste dans un style friendly
 
 ## Ordre de la page d'accueil
-1. À compléter
-2. À compléter
-3. À compléter
+1. ce que propose l'atelier 
+2. les prix
+3. les horaires 
