@@ -2,9 +2,9 @@
 
 > ⚠️ **Vérifiez l'adresse en haut de votre navigateur.** Si elle contient `MediaDesignLab-EDNA`, vous êtes dans le dépôt du lab (le modèle) : **ne modifiez rien ici**. Votre travail se fait dans `votre-pseudo/examen-vibe-coding`.
 
-[Votre prénom et votre nom]
+Emma GREGOIRE
 
-**Mon site en ligne** : [l'adresse de votre site GitHub Pages]
+**Mon site en ligne** : (https://em0740987554.github.io/examen-vibe-coding/)
 
 ---
 
